@@ -1,0 +1,4 @@
+name: aka-booster
+main: com.github.lukoxyz.booster.BoosterPlugin
+version: 1.0.0
+softdepend: [ "mcMMO" ]

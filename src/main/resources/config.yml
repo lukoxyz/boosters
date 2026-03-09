@@ -1,0 +1,8 @@
+storage:
+  # Storage type: HIKARI_CP (for MySQL/MariaDB/etc) or SQLITE (file-based)
+  type: "SQLITE"
+
+  # If you selected HIKARI_CP (MySQL), configure the connection details below
+  url: "jdbc:mysql://127.0.0.1:3306/minecraft"  # MySQL JDBC URL
+  username: "lpuser"                            # MySQL username
+  password: "pass"                              # MySQL password
